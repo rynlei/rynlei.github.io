@@ -148,7 +148,7 @@ def render(live):
     print_link = ''
     if proto:
         cns = dict(src='assets/img/lab/cns-neuron.jpg', alt='Violet and cyan filaments radiating from a bright centre against a black background', photo=True,
-            kicker='Poster presentation &middot; Accepted',
+            kicker='Poster presentation &middot; Submitted',
             title='Context as an Anchor of Episodic Recollection: A Test of the Context Maintenance and Retrieval (CMR) Framework in the Real World',
             meta='<em>Lei, D.</em>, Lohnas, L., Seger, S., Lega, B., &amp; Barense, M. D. (2027) &middot; Cognitive Neuroscience Society 34th Annual Meeting, Boston &middot; March 2027',
             desc='Retrieved-context models such as CMR hold that recalling a memory reinstates its temporal context, which then guides what comes to mind next. This poster takes that account out of the laboratory, testing its predictions against real-world autobiographical memories recorded with HippoCamera.')
@@ -234,7 +234,7 @@ def render(live):
       <div class="mega-col">
         <p class="mega-label">Elsewhere</p>
         <a href="project-hckh.html">HippoCamera Knowledge Hub</a>
-        <a href="{cv}">Curriculum vitae (PDF{', November 2026' if proto else ''})</a>
+        <a href="{cv}">Curriculum vitae (PDF{', December 2026' if proto else ''})</a>
       </div>
     </div>
   </div>'''
@@ -365,7 +365,7 @@ permalink: {'/' if live else '/lab.html'}
         <ul class="ap-stats">
 {highlights_html}
         </ul>
-        <p class="section-cta"><a href="{cv}">Download the full CV{' (November 2026)' if proto else ''} <span aria-hidden="true">&rarr;</span></a></p>
+        <p class="section-cta"><a href="{cv}">Download the full CV{' (December 2026)' if proto else ''} <span aria-hidden="true">&rarr;</span></a></p>
       </div>
     </section>
 {experience}
