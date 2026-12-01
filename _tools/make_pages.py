@@ -159,7 +159,7 @@ def render(live):
             cta='<a href="assets/pdf/DL_OSNC-2026_poster.pdf">View the poster <span aria-hidden="true">&rarr;</span></a>',
             desc='Retrieved-context theory predicts that recalling an event reinstates its temporal context, yet this has only been tested in the laboratory. This poster reports the behavioural phase of the thesis, which tests the prediction in real-world autobiographical memory with HippoCamera, and sets out the planned ambulatory intracranial recordings in patients implanted with the NeuroPace RNS system.')
         epic = dict(src='assets/img/lab/epic-at-title.webp', alt='Title slide of The HippoCamera Knowledge Hub Program talk at the AGE-WELL EPIC 2026 conference, with an older man in a cap smiling and the partner logos', photo=True,
-            kicker='Conference presentation',
+            kicker='Talk',
             title='The HippoCamera Knowledge Hub Program',
             meta='<em>Lei, D.</em>, Brachaniec, M., Hong, B., Hughes, E. C., &amp; Barense, M. D. (2026) &middot; AGE-WELL EPIC-AT 7th Annual Conference',
             cta='<a href="https://youtu.be/lrgng-rhZew">Watch the talk <span aria-hidden="true">&rarr;</span></a>',
@@ -179,7 +179,7 @@ def render(live):
         footer_out = footer_out.replace('    <p>&copy; Copyright 2026 Darin Lei. Hosted by GitHub Pages.</p>',
             '    <p class="footer-email"><a href="mailto:darin.lei@mail.utoronto.ca">darin.lei@mail.utoronto.ca</a></p>\n    <p>&copy; Copyright 2026 Darin Lei. Hosted by GitHub Pages.</p>')
         groups = [('Programming &amp; data analysis', 'R, Python, MATLAB, JavaScript, HTML5/CSS, jamovi, JASP, NVivo (qualitative analysis), Taguette'),
-                  ('Neuroimaging', 'FSL (FEAT, FLIRT, BET, MELODIC, TBSS, FSLeyes), FreeSurfer'),
+                  ('Neuroimaging', 'FSL (FEAT, FLIRT, BET, MELODIC, TBSS, FSLeyes), FreeSurfer, MRIcron, MNE-Python'),
                   ('Experiment design &amp; programming', 'PsychoPy, Psychtoolbox (MATLAB), Qualtrics, Lookit, REDCap'),
                   ('Design &amp; graphics', 'Adobe Photoshop, Adobe Lightroom, Figma, Canva, Blender'),
                   ('Training &amp; certification', 'TCPS 2 CORE (research ethics); CIHR Institute of Gender and Health modules; Montreal Cognitive Assessment (MoCA) certification')]
@@ -210,6 +210,7 @@ def render(live):
         <ul class="ap-exp">
 {exp_rows}
         </ul>
+        <p class="ap-exp-service"><span class="ap-exp-service-label">Service</span> Editor, <em>Mentis: Journal of Cognitive Science and Artificial Intelligence</em>, November 2026 &ndash; present</p>
       </div>
     </section>
 '''
