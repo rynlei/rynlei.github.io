@@ -152,6 +152,11 @@ def render(live):
             title='Context as an Anchor of Episodic Recollection: A Test of the Context Maintenance and Retrieval (CMR) Framework in the Real World',
             meta='<em>Lei, D.</em>, Lohnas, L., Seger, S., Lega, B., &amp; Barense, M. D. (2027) &middot; Cognitive Neuroscience Society 34th Annual Meeting, Boston &middot; March 2027',
             desc='Retrieved-context models such as CMR hold that recalling a memory reinstates its temporal context, which then guides what comes to mind next. This poster takes that account out of the laboratory, testing its predictions against real-world autobiographical memories recorded with HippoCamera.')
+        casa = dict(src='assets/img/neuron-background.jpg', alt='Network of violet neurons against a dark background', photo=True,
+            kicker='Talk',
+            title='Cross-Species Profiling of Psychedelic Action: A Proposal for Assessing the Role of an Evolutionarily Conserved 5-HT Receptor Architecture in Psychedelic Effects on Consciousness',
+            meta='<em>Lei, D.</em> (2026) &middot; December Colloquium, Cognitive Science and Artificial Intelligence Students&rsquo; Association (CASA), University of Toronto',
+            desc='A proposal to compare the action of psychedelics across species that share a conserved serotonin receptor architecture. The aim is to separate the effects on consciousness that depend on that shared architecture from those that depend on the human brain in particular.')
         osnc = dict(src='assets/img/lab/osnc-neurons.jpg', alt='Rendered neurons with glowing cell bodies against a dark background', photo=True,
             kicker='Poster presentation &middot; Best Undergraduate Poster Award',
             title='Determining the Mechanisms of Temporal Context Recovery in Autobiographical Memory with Ambulatory Intracranial Recording',
@@ -168,7 +173,7 @@ def render(live):
         papers, posters = [dict(c) for c in pubs_out[:2]], pubs_out[2:]
         for c in papers: c['meta'] = c['meta'] + ', student-reviewed'
         star = [c for c in posters if 'STAR' in c['meta']]; purc = [c for c in posters if 'Undergraduate Research Community' in c['meta']]
-        pubs_out = papers + [cns, osnc] + star + [epic] + purc
+        pubs_out = papers + [cns, casa, osnc] + star + [epic] + purc
         STATUS = {'assets/img/lab/rns-illustration.jpg': 'Data analysis &middot; October 2026',
                   'assets/img/lab/sleep-memory-1600.jpg': 'Data collection &middot; August 2026',
                   'assets/img/lab/hckh-program-towel.webp': 'Manuscript writing &middot; August 2026'}
