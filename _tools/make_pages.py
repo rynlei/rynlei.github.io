@@ -152,7 +152,7 @@ def render(live):
             title='Context as an Anchor of Episodic Recollection: A Test of the Context Maintenance and Retrieval (CMR) Framework in the Real World',
             meta='<em>Lei, D.</em>, Lohnas, L., Seger, S., Lega, B., &amp; Barense, M. D. (2027) &middot; Cognitive Neuroscience Society 34th Annual Meeting, Boston &middot; March 2027',
             desc='Retrieved-context models such as CMR hold that recalling a memory reinstates its temporal context, which then guides what comes to mind next. This poster takes that account out of the laboratory, testing its predictions against real-world autobiographical memories recorded with HippoCamera.')
-        casa = dict(src='assets/img/lab/cns-neuron.jpg', alt='Violet and cyan filaments radiating from a bright centre against a black background', photo=True,
+        casa = dict(src='assets/img/neuron-background.jpg', alt='Network of violet neurons against a dark background', photo=True,
             kicker='Talk',
             title='Cross-Species Profiling of Psychedelic Action: A Proposal for Assessing the Role of an Evolutionarily Conserved 5-HT Receptor Architecture in Psychedelic Effects on Consciousness',
             meta='<em>Lei, D.</em> (2026) &middot; December Colloquium, Cognitive Science and Artificial Intelligence Students&rsquo; Association (CASA), University of Toronto',
