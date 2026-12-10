@@ -1,0 +1,44 @@
+/* Writing pages: an Apple Support-style article sheet on the dark site.
+   One white sheet, a narrow text column, large title, quiet metadata. */
+.blog { padding-top: 7rem; }
+.sup {
+  max-width: 60rem; margin: 0 auto 2rem; padding: 3.5rem clamp(1.25rem, 6vw, 7rem) 3rem;
+  background: #fff; color: #1d1d1f; border-radius: 1.75rem;
+  font-size: 1.0625rem; line-height: 1.47; letter-spacing: -0.022em;
+}
+.sup a { color: var(--accent-strong, #5563c1); text-decoration: none; }
+.sup a:hover { text-decoration: underline; }
+.sup-crumbs { font-size: 0.75rem; color: #6e6e73; margin: 0 0 1.75rem; }
+.sup-crumbs a { color: #6e6e73; }
+.sup-crumbs span[aria-hidden] { margin: 0 0.35rem; }
+.sup h1 { margin: 0 0 1rem; font-size: clamp(2rem, 4vw, 2.5rem); line-height: 1.1; font-weight: 600; letter-spacing: -0.015em; color: #1d1d1f; }
+.sup-summary { margin: 0 0 2rem; font-size: 1.1875rem; line-height: 1.42; color: #424245; }
+.sup-body h2 { margin: 2.25rem 0 0.75rem; font-size: 1.5rem; line-height: 1.2; font-weight: 600; letter-spacing: -0.01em; color: #1d1d1f; }
+.sup-body h3 { margin: 1.75rem 0 0.5rem; font-size: 1.1875rem; font-weight: 600; color: #1d1d1f; }
+.sup-body p { margin: 0 0 1rem; }
+.sup-body ul, .sup-body ol { margin: 0 0 1rem; padding-left: 1.4rem; }
+.sup-body li { margin: 0 0 0.4rem; }
+.sup-body li::marker { color: #86868b; }
+.sup-body figure { margin: 1.5rem 0; }
+.sup-body figure img { display: block; width: 100%; height: auto; border-radius: 0.75rem; }
+.sup-body figcaption { margin-top: 0.5rem; font-size: 0.8125rem; color: #6e6e73; }
+.sup-body .sup-note { margin: 1.5rem 0; padding: 1rem 1.25rem; background: #f5f5f7; border-radius: 0.75rem; font-size: 0.9375rem; }
+.sup-body .sup-note p:last-child { margin: 0; }
+.sup-body table { width: 100%; border-collapse: collapse; margin: 1.25rem 0; font-size: 0.9375rem; }
+.sup-body th, .sup-body td { text-align: left; padding: 0.6rem 0.75rem; border-bottom: 1px solid #d2d2d7; vertical-align: top; }
+.sup-body th { font-weight: 600; color: #1d1d1f; }
+.sup-foot { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid #d2d2d7; }
+.sup-published, .sup-back { margin: 0 0 0.4rem; font-size: 0.8125rem; color: #6e6e73; }
+.sup-back a { color: var(--accent-strong, #5563c1); }
+/* index */
+.sup-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid #d2d2d7; }
+.sup-item { padding: 1.25rem 0; border-bottom: 1px solid #d2d2d7; }
+.sup-item > a { font-size: 1.1875rem; font-weight: 600; color: #1d1d1f; }
+.sup-item > a:hover { color: var(--accent-strong, #5563c1); text-decoration: none; }
+.sup-item-summary { margin: 0.3rem 0 0.35rem; color: #424245; }
+.sup-item-date { margin: 0; font-size: 0.8125rem; color: #6e6e73; }
+.sup-empty { margin: 0; padding: 1.25rem 0 0; border-top: 1px solid #d2d2d7; color: #424245; }
+@media (max-width: 48em) {
+  .blog { padding-top: 5.5rem; }
+  .sup { margin: 0 0.75rem 1.5rem; padding: 2.25rem 1.25rem 2rem; border-radius: 1.25rem; }
+}

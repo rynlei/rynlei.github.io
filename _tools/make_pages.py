@@ -129,6 +129,7 @@ DESKTOP_NAV = {'live': 'apple', 'lab': 'apple'}
 # The More menu: 'panel' (small dropdown under the button) or 'mega' (full-width black sheet, as Apple's global menu). Lab experiment: mega.
 MORE_STYLE = {'live': 'mega', 'lab': 'mega'}
 # Committee-review additions (OSNC poster card, EPIC-AT talk, CV-style skills, project status, graduation line, visible email, print stylesheet). Lab prototype.
+BLOG = {'live': False, 'lab': True}   # 'Writing' entry in More and the phone menu (blog.html)
 PROTO = {'live': True, 'lab': True}
 # Cloudflare Web Analytics beacon (no cookies or local storage); emitted on the live home page only
 ANALYTICS = '  <!-- Cloudflare Web Analytics --><script type=\'module\' src=\'https://static.cloudflareinsights.com/beacon.min.js\' data-cf-beacon=\'{"token": "5b027d490a3f4799bf9f8fb65f310082"}\'></script><!-- End Cloudflare Web Analytics -->'  # False, True (pill), or 'apple' (thin full-width local nav)
@@ -240,7 +241,7 @@ def render(live):
       </div>
       <div class="mega-col">
         <p class="mega-label">Elsewhere</p>
-        <a href="project-hckh.html">HippoCamera Knowledge Hub</a>
+        {'<a href="blog.html">Writing</a>' + chr(10) + '        ' if BLOG['live' if live else 'lab'] else ''}<a href="project-hckh.html">HippoCamera Knowledge Hub</a>
         <a href="{cv}">Curriculum vitae (PDF{', December 2026' if proto else ''})</a>
       </div>
     </div>
@@ -332,7 +333,7 @@ permalink: {'/' if live else '/lab.html'}
       <a href="#projects">Ongoing Projects</a>
       <a href="#publications">Publications</a>
       <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
+      <a href="#contact">Contact</a>{chr(10) + '      <a href="blog.html">Writing</a>' if BLOG['live' if live else 'lab'] else ''}
     </nav>
 {df}
   </aside>
