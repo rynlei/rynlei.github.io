@@ -216,6 +216,7 @@ def render(live):
 {exp_rows}
         </ul>
         <p class="ap-exp-service"><span class="ap-exp-service-label">Service</span> Editor, <em>Mentis: Journal of Cognitive Science and Artificial Intelligence</em>, November 2026 &ndash; present</p>
+        <p class="ap-exp-service"><span class="ap-exp-service-label">Teaching</span> Guest lecture, BPM339: Mind, Self, and Consciousness, University of Toronto, 7 December 2026</p>
       </div>
     </section>
 '''
